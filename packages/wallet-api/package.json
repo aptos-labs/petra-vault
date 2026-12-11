@@ -7,9 +7,9 @@
   },
   "devDependencies": {
     "@aptos-labs/typescript-config-petra-vault": "workspace:*",
-    "@aptos-labs/ts-sdk": "^7.3.0"
+    "@aptos-labs/ts-sdk": "^8.0.1"
   },
   "peerDependencies": {
-    "@aptos-labs/ts-sdk": "^7"
+    "@aptos-labs/ts-sdk": "^8.0.0"
   }
 }

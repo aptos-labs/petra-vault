@@ -67,12 +67,12 @@
   "devDependencies": {
     "@aptos-labs/typescript-config-petra-vault": "workspace:*",
     "@parcel/watcher": "^2.5.6",
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "~1.65.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "buffer": "^6.0.3",
     "eslint-plugin-turbo": "catalog:",
-    "playwright": "^1.59.1",
+    "playwright": "~1.65.2",
     "tsup": "^8.5.1",
     "webpack": "^5.113.0"
   }

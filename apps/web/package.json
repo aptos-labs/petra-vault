@@ -19,7 +19,7 @@
   "dependencies": {
     "@aptos-labs/js-pro": "^0.1.7",
     "@aptos-labs/react": "^0.1.7",
-    "@aptos-labs/ts-sdk": "^7.3.0",
+    "@aptos-labs/ts-sdk": "^8.0.2",
     "@aptos-labs/wallet-adapter-react": "^8.3.3",
     "@aptos-labs/wallet-api": "workspace:*",
     "@aptos-labs/wallet-standard": "^0.5.2",
@@ -67,12 +67,12 @@
   "devDependencies": {
     "@aptos-labs/typescript-config-petra-vault": "workspace:*",
     "@parcel/watcher": "^2.5.6",
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "~1.65.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "buffer": "^6.0.3",
     "eslint-plugin-turbo": "catalog:",
-    "playwright": "^1.59.1",
+    "playwright": "~1.65.2",
     "tsup": "^8.5.1",
     "webpack": "^5.113.0"
   }

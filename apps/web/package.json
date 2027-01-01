@@ -17,12 +17,12 @@
     "check-types": "tsc --noEmit"
   },
   "dependencies": {
-    "@aptos-labs/js-pro": "^0.1.7",
-    "@aptos-labs/react": "^0.1.7",
-    "@aptos-labs/ts-sdk": "^8.0.2",
-    "@aptos-labs/wallet-adapter-react": "^8.3.3",
+    "@aptos-labs/js-pro": "^1.0.0",
+    "@aptos-labs/react": "^1.0.0",
+    "@aptos-labs/ts-sdk": "^8.1.0",
+    "@aptos-labs/wallet-adapter-react": "^10.2.0",
     "@aptos-labs/wallet-api": "workspace:*",
-    "@aptos-labs/wallet-standard": "^0.5.2",
+    "@aptos-labs/wallet-standard": "^3.0.0",
     "@hookform/resolvers": "^7.0.8",
     "@next/third-parties": "^16.4.6",
     "@noble/hashes": "^1.8.0",

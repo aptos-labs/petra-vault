@@ -1,6 +1,9 @@
 import {
   AccountAddress,
+  AnyPublicKey,
   Ed25519PublicKey,
+  MultiEd25519PublicKey,
+  MultiKey,
   PublicKey,
   SigningScheme
 } from '@aptos-labs/ts-sdk';
@@ -24,6 +27,15 @@ export default class MockPetraWalletAccount implements AptosWalletAccount {
   get signingScheme() {
     if (this.#publicKey instanceof Ed25519PublicKey) {
       return SigningScheme.Ed25519;
+    }
+    if (this.#publicKey instanceof MultiEd25519PublicKey) {
+      return SigningScheme.MultiEd25519;
+    }
+    if (this.#publicKey instanceof AnyPublicKey) {
+      return SigningScheme.SingleKey;
+    }
+    if (this.#publicKey instanceof MultiKey) {
+      return SigningScheme.MultiKey;
     }
     throw new Error('Unsupported public key type');
   }

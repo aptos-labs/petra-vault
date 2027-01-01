@@ -26,6 +26,7 @@ import {
   AptosSignTransactionOutput,
   AptosWallet,
   NetworkInfo,
+  TransactionHash,
   UserResponse,
   UserResponseStatus
 } from '@aptos-labs/wallet-standard';
@@ -211,8 +212,12 @@ export class MockPetraWallet implements AptosWallet {
       transaction
     });
 
+    const hash: TransactionHash = pendingTransaction.hash.startsWith('0x')
+      ? (pendingTransaction.hash as TransactionHash)
+      : `0x${pendingTransaction.hash}`;
+
     return {
-      args: { hash: pendingTransaction.hash },
+      args: { hash },
       status: UserResponseStatus.APPROVED
     };
   }

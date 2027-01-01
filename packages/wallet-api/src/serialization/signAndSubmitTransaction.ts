@@ -1,3 +1,5 @@
+import '@aptos-labs/ts-sdk/ml-dsa-44';
+import '@aptos-labs/ts-sdk/slh-dsa-sha2-128s';
 import {
   AccountAuthenticator,
   RawTransaction,
